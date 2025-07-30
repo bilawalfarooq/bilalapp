@@ -1,3 +1,38 @@
+# Bilal Hijama Clinic React Native App
+
+This app displays https://cms.bilalhijamaclinic.com/ in a WebView and works on both Android and iOS. It includes:
+- Required permissions for WebView
+- Navigation handling within the WebView
+- Prevents opening external browsers
+- Loading indicator while the page loads
+- App bar with the title "Bilal Hijama Clinic"
+
+## Getting Started
+
+Follow the steps below to run the app:
+
+1. Start Metro:
+   ```sh
+   npm start
+   ```
+2. Run on Android:
+   ```sh
+   npm run android
+   ```
+3. Run on iOS:
+   ```sh
+   npm run ios
+   ```
+
+## Permissions
+- Android: Internet permission is required (already included by default).
+- iOS: No extra permissions needed for WebView.
+
+## Customization
+- Edit `App.tsx` to change WebView behavior or UI.
+
+---
+
 This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
 # Getting Started
